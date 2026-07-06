@@ -4,9 +4,9 @@
 
 :root {
     /* Colors - Dark Theme Base (Midnight Blue & Charcoal) */
-    --bg-primary: #040714;      /* Midnight Blue profundo */
+    --bg-primary: #040714;    /* Midnight Blue profundo */
     --bg-secondary: #0b1126;    /* Dark Navy/Slate */
-    --bg-tertiary: #111a36;     /* Deep Steel Blue */
+    --bg-tertiary: #111a36;    /* Deep Steel Blue */
     --bg-card: rgba(11, 17, 38, 0.7);
     
     /* Logo Warm Orange/Red-Orange Accents (from logo 'ANDRADE') */
@@ -284,7 +284,7 @@ section {
     display: flex;
     align-items: center;
     padding: 120px 0 80px 0;
-    background: url('../assets/caminhao.jpg') no-repeat center center;
+    background: url('caminhao.jpg') no-repeat center center;
     background-size: cover;
     border-bottom: 1px solid var(--border-color);
 }
@@ -292,7 +292,7 @@ section {
 .hero-overlay {
     position: absolute;
     inset: 0;
-    /* Opacity reduced (from 0.85/0.98 to 0.60/0.88) to leave the truck background more visible */
+    /* Opacity reduced to leave the truck background more visible */
     background: linear-gradient(180deg, rgba(4, 7, 20, 0.60) 0%, rgba(4, 7, 20, 0.88) 100%),
                 radial-gradient(circle at center, rgba(240, 92, 33, 0.08) 0%, transparent 70%);
     z-index: 1;
@@ -648,23 +648,18 @@ section {
     margin-bottom: 20px;
 }
 
-/* 
-   Hover properties applied directly to static state here to 
-   differentiate this LP and show premium elevated states instantly.
-*/
 .differentials-section .diff-item {
     display: flex;
     gap: 24px;
     background-color: #ffffff;
-    border: 1px solid rgba(240, 92, 33, 0.22); /* Static colored border */
+    border: 1px solid rgba(240, 92, 33, 0.22); 
     border-radius: var(--radius-lg);
     padding: 40px 30px;
-    transform: translateY(-4px); /* Static translation */
-    box-shadow: 0 15px 35px -10px rgba(240, 92, 33, 0.12); /* Static shadow */
+    transform: translateY(-4px); 
+    box-shadow: 0 15px 35px -10px rgba(240, 92, 33, 0.12); 
     transition: var(--transition-smooth);
 }
 
-/* Added very slight extra lift on hover just to keep it interactive but keep the main properties static */
 .differentials-section .diff-item:hover {
     border-color: var(--accent-orange);
     box-shadow: 0 20px 40px -15px rgba(240, 92, 33, 0.22);
@@ -675,7 +670,7 @@ section {
     font-family: var(--font-title);
     font-size: 2.2rem;
     font-weight: 800;
-    color: var(--accent-orange); /* Static color directly */
+    color: var(--accent-orange); 
     line-height: 1;
     transition: var(--transition-smooth);
 }
